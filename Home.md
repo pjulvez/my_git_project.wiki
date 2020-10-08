@@ -1,0 +1,12 @@
+![git log --oneline](https://raw.githubusercontent.com/pjulvez/my_git_project/eba0ff4aaa4cd04ffdb3e4bded62fa61c1fab792/git_log_--oneline.png)
+
+- git log --oneline mostra els commits que has fet.
+
+
+![git branch](https://github.com/pjulvez/my_git_project/blob/eba0ff4aaa4cd04ffdb3e4bded62fa61c1fab792/git_branch_devel.png)
+
+- git branch serveix per a crear una branca
+
+![git checkout](https://raw.githubusercontent.com/pjulvez/my_git_project/eba0ff4aaa4cd04ffdb3e4bded62fa61c1fab792/git_checkout_devel.png)
+
+- git checkout permet canviar de branca.
