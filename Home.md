@@ -15,3 +15,11 @@
 - Creem un fitxer amb gedit,el pujem amb git add i fem el git commit.
 
 
+- Amb git merge pots actualitzar una branca.
+
+
+- Amb git delete -d pots borrar branques.
+
+
+
+
