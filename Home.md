@@ -10,3 +10,8 @@
 ![git checkout](https://raw.githubusercontent.com/pjulvez/my_git_project/eba0ff4aaa4cd04ffdb3e4bded62fa61c1fab792/git_checkout_devel.png)
 
 - git checkout permet canviar de branca.
+
+![showing_lod](https://raw.githubusercontent.com/pjulvez/my_git_project/b13eb5d2efe3ec2cc53465ba504cd565f6d53db7/showing_log.md.png)
+- Creem un fitxer amb gedit,el pujem amb git add i fem el git commit.
+
+
