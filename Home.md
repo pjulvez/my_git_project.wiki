@@ -14,6 +14,8 @@
 ![showing_lod](https://raw.githubusercontent.com/pjulvez/my_git_project/b13eb5d2efe3ec2cc53465ba504cd565f6d53db7/showing_log.md.png)
 - Creem un fitxer amb gedit,el pujem amb git add i fem el git commit.
 
+![Actualitzar branca](https://raw.githubusercontent.com/pjulvez/my_git_project/56932c5da4c1a223f8631f37e3823f4079073320/actualitzar_branca.png)
+
 
 - Amb git merge pots actualitzar una branca.
 
