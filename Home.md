@@ -25,6 +25,16 @@
 
 ![log](https://raw.githubusercontent.com/pjulvez/my_git_project/56932c5da4c1a223f8631f37e3823f4079073320/online_decorate_graph.png)
 
-- Podem veure els logs a nivell d'arrel
+- Podem veure els logs a nivell d'arrel.
+
+![config](https://raw.githubusercontent.com/pjulvez/my_git_project/c5e5701e2da421a3bfe8f60164fff774b5c5c954/config.md.png)
+
+- Creem i afegim el fitxer config.
+
+https://raw.githubusercontent.com/pjulvez/my_git_project/c5e5701e2da421a3bfe8f60164fff774b5c5c954/git_show.png
+
+- Fem git show a un commit per fer un contingut.
+
+
 
 
