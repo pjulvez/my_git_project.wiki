@@ -19,9 +19,12 @@
 
 - Amb git merge pots actualitzar una branca.
 
+![Esborrar branca](https://raw.githubusercontent.com/pjulvez/my_git_project/56932c5da4c1a223f8631f37e3823f4079073320/borrar_branques.png)
 
 - Amb git delete -d pots borrar branques.
 
+![log](https://raw.githubusercontent.com/pjulvez/my_git_project/56932c5da4c1a223f8631f37e3823f4079073320/online_decorate_graph.png)
 
+- Podem veure els logs a nivell d'arrel
 
 
