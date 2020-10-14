@@ -37,7 +37,36 @@
 
 ![index](https://raw.githubusercontent.com/pjulvez/my_git_project/80d22e1f6632f41e038de8b6becc9cb6f7ab237e/cat_index.png)
 
-- Aqui podem veure el index
+- Aquí podem veure el index.
 
+![branques](https://raw.githubusercontent.com/pjulvez/my_git_project/ea6802eb8661175ea3feaf478dbc10ad3239a0e7/branch_master.png)
 
+- Ara fem uns canvis a les rames.
 
+![canviar branca master](https://raw.githubusercontent.com/pjulvez/my_git_project/ea6802eb8661175ea3feaf478dbc10ad3239a0e7/canviar_branca.png)
+
+- Mirem algunes comandes relacionades amb canviar la branca master.
+
+![git diff](https://raw.githubusercontent.com/pjulvez/my_git_project/4aab5fc4f8abbc781b3c07bd9ee53036a836fd4a/git_diff.png)
+
+- Amb git diff pots veure les modificacions que es fan en un fitxer i també permet veure els canvis entre dos commits.
+
+![git show](https://raw.githubusercontent.com/pjulvez/my_git_project/4aab5fc4f8abbc781b3c07bd9ee53036a836fd4a/git_diff_show.png)
+
+- Amb git show podem veure el contingut de un commit.
+
+![canviar_commit_head](https://raw.githubusercontent.com/pjulvez/my_git_project/f204106e744e8e279aa1c54d2e647b26f7c851f0/git_branch_head.png)
+
+- Així es desacopla el head.
+
+![git_branch_switch](https://raw.githubusercontent.com/pjulvez/my_git_project/f204106e744e8e279aa1c54d2e647b26f7c851f0/git_branch_head_switchs.png)
+
+- Per desacoplar el head i canviar les branques.
+
+![french](https://raw.githubusercontent.com/pjulvez/my_git_project/582b96b0a89b5492dc3f1248a00b32a46b0aaa3b/french.png)
+
+- Canvia el nom del commit.
+
+![git_reset](https://raw.githubusercontent.com/pjulvez/my_git_project/582b96b0a89b5492dc3f1248a00b32a46b0aaa3b/git_reset.png)
+
+- Fa un reset del commit.
