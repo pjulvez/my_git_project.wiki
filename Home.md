@@ -31,10 +31,13 @@
 
 - Creem i afegim el fitxer config.
 
-https://raw.githubusercontent.com/pjulvez/my_git_project/c5e5701e2da421a3bfe8f60164fff774b5c5c954/git_show.png
+![git show](https://raw.githubusercontent.com/pjulvez/my_git_project/c5e5701e2da421a3bfe8f60164fff774b5c5c954/git_show.png)
 
 - Fem git show a un commit per fer un contingut.
 
+![index](https://raw.githubusercontent.com/pjulvez/my_git_project/80d22e1f6632f41e038de8b6becc9cb6f7ab237e/cat_index.png)
+
+- Aqui podem veure el index
 
 
 
