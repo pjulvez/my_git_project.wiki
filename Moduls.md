@@ -15,7 +15,7 @@
 
 - La pujem.
 
-https://raw.githubusercontent.com/pjulvez/my_git_project/e2c88d5fb7cd94ffdccbc2fe6365657d8c703a9e/branca2.3.png
+![](https://raw.githubusercontent.com/pjulvez/my_git_project/e2c88d5fb7cd94ffdccbc2fe6365657d8c703a9e/branca2.3.png)
 
 - Creem la branca
 
